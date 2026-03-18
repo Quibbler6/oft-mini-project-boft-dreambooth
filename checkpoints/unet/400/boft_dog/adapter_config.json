@@ -1,0 +1,34 @@
+{
+  "auto_mapping": {
+    "base_model_class": "UNet2DConditionModel",
+    "parent_library": "diffusers.models.unets.unet_2d_condition"
+  },
+  "base_model_name_or_path": null,
+  "bias": "boft_only",
+  "boft_block_num": 8,
+  "boft_block_size": 0,
+  "boft_dropout": 0.1,
+  "boft_n_butterfly_factor": 1,
+  "exclude_modules": null,
+  "fan_in_fan_out": false,
+  "inference_mode": true,
+  "init_weights": true,
+  "layers_pattern": null,
+  "layers_to_transform": null,
+  "modules_to_save": null,
+  "peft_type": "BOFT",
+  "peft_version": "0.18.2.dev0@c1e8a27a87331e79b0fd504ef1295922e257c902",
+  "revision": null,
+  "target_modules": [
+    "to_k",
+    "to_q",
+    "key",
+    "to_out.0",
+    "query",
+    "add_k_proj",
+    "value",
+    "add_v_proj",
+    "to_v"
+  ],
+  "task_type": null
+}
